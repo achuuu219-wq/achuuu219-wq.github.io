@@ -1,76 +1,51 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Indhra I, software developer</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Indhra I | Software Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f6f8;--fg:#13293d;--mute:#4d6478;--acc:#0b6e69;--line:#c9d5de}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1d2b;--fg:#e6eef4;--mute:#9fb4c6;--acc:#5fd0c5;--line:#2a4054}}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Trebuchet MS",system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding:48px 20px}
-h1{font:700 clamp(2.5rem,9vw,4.5rem)/1.05 Georgia,serif;margin:0 0 12px}
-h2{font:700 1.4rem Georgia,serif;margin:48px 0 8px;border-top:1px solid var(--line);padding-top:20px}
-h3{margin:16px 0 4px;font-size:1.05rem}
-a{color:var(--acc)}
-p{margin:6px 0}
-.mute{color:var(--mute)}
-.project{border-left:4px solid var(--acc);padding-left:18px}
-
-html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:700}
-.btn{display:inline-block;background:var(--acc);color:var(--bg);padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:700;margin:14px 10px 0 0}
-.alt{background:none;color:var(--acc);border:2px solid var(--acc);padding:8px 16px}
-a:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
-section{scroll-margin-top:60px}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px}
-</style>
-</head>
-<body>
-<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<main>
-<h1>Indhra I</h1>
-<p>Software developer working with Java, Python, React and Node.js.</p>
-<p class="mute">Capgemini, Coimbatore</p>
-<a class="btn" href="#projects">See my projects</a><a class="btn alt" href="mailto:sheemaaswathy@gmail.com">Email me</a>
-
-<section id="projects"><h2>Projects</h2>
-<div class="project">
-<h3>Twiggy Genie</h3>
-<p>An AI-powered food ordering app built with React, Java and Node.js.</p>
-<p><a href="https://twiggy-genie-debj.onrender.com/">Open the live demo</a></p>
-</div>
-<h3>Early Parkinson’s disease prediction</h3>
-<p>An academic machine-learning project on predictive analysis for early identification.</p>
-
-</section>
-<section id="experience"><h2>Experience</h2>
-<h3>AI Adoption Analyst, Capgemini</h3>
-<p>Analyse AI automation tool behaviour, and report on operational data with Excel and Power BI.</p>
-<h3>Software Engineer, IT support, Capgemini</h3>
-<p>Manage service desk tickets, troubleshoot user issues and escalate when needed. At Capgemini since March 2025.</p>
-<h3>Java full-stack intern, LS Automotive India, Chennai</h3>
-
-</section>
-<section id="skills"><h2>Skills</h2>
-<div class="skills">
-<div><h3>Languages</h3><p>Java, Python, JavaScript, HTML, CSS</p></div>
-<div><h3>Frameworks</h3><p>React, Node.js</p></div>
-<div><h3>Fundamentals</h3><p>OOP, data structures and algorithms</p></div>
-<div><h3>Tools</h3><p>Git, GitHub, Excel, Power BI</p></div>
-</div>
-</section>
-<section id="education"><h2>Education and certifications</h2>
-<p>M.Sc. Information Technology, University of Madras (Distance Education), 2026</p>
-<p>B.Sc. Computer Science, S.T. Hindu College, 2024</p>
-<p>Certified Java Full-Stack Developer; NPTEL Industry and Industrial Internet of Things</p>
-
-</section>
-<section id="contact"><h2>Contact</h2>
-<p><a href="mailto:sheemaaswathy@gmail.com">sheemaaswathy@gmail.com</a></p>
-</section>
-</main>
-</body>
-</html>
+:root{--bg:#f7f9fc;--card:#fff;--fg:#101a33;--mute:#56627e;--acc:#0f766e;--line:#dfe5f0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b1224;--card:#131d36;--fg:#eaf0ff;--mute:#a3b0cf;--acc:#4fd8c4;--line:#27355a}}
+html{scroll-behavior:smooth}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Sora,system-ui,sans-serif}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;justify-content:center;flex-wrap:wrap;gap:4px;padding:10px}
+nav a{color:var(--fg);text-decoration:none;padding:4px 14px;border-radius:20px;font-size:.9rem}
+nav a:hover{background:var(--acc);color:var(--card)}
+.hero{background:radial-gradient(circle at 80% 20%,#14807a,#14264f 55%,#0b1224);color:#fff;padding:64px 20px}
+.in{max-width:1000px;margin:auto;display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:center;gap:48px}
+.text{flex:1 1 340px}
+h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.1;margin:0}
+.role{font-size:1.3rem;font-weight:600;margin:8px 0}
+.photo{width:min(300px,80vw);aspect-ratio:4/5;object-fit:cover;border-radius:160px 160px 24px 24px;border:6px solid #fff;box-shadow:18px 18px 0 #f2b84b;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.btn{display:inline-block;background:#f2b84b;color:#101a33;padding:10px 22px;border-radius:30px;text-decoration:none;font-weight:600;margin:14px 8px 0 0}
+section{max-width:1000px;margin:auto;padding:56px 20px 0;scroll-margin-top:60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:4px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--acc)}
+h3{margin:0 0 8px;font-size:1.1rem}p{margin:0 0 8px}a{color:var(--acc)}.mute{color:var(--mute)}
+.time{border-left:3px solid var(--acc);padding-left:24px}.time .card{margin-bottom:16px}
+footer{text-align:center;padding:48px 20px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<header class="hero" id="home"><div class="in"><div class="text"><h1>Indhra I</h1><p class="role">Software Developer</p><p>I work with Java, Python, React and Node.js, and I’m currently at Capgemini, Coimbatore.</p>
+<a class="btn" href="#projects">View my work</a><a class="btn" href="mailto:sheemaaswathy@gmail.com">Email me</a></div>
+<img class="photo" src="photo.jpg" alt="Portrait of Indhra I"></div></header>
+<section id="about"><h2>About me</h2><p>I’m a software development-focused IT professional with experience in technical support and AI adoption. I bring clear communication, analytical thinking and a practical approach to problem-solving.</p></section>
+<section id="projects"><h2>Projects</h2><div class="grid">
+<div class="card"><h3>Twiggy Genie</h3><p>An AI-powered food ordering application built with React, Java and Node.js.</p><a href="https://twiggy-genie-debj.onrender.com/">Open the live demo</a></div>
+<div class="card"><h3>Early Parkinson’s disease prediction</h3><p>An academic machine-learning project on predictive analysis for early identification.</p></div></div></section>
+<section id="experience"><h2>Experience</h2><div class="time">
+<div class="card"><h3>AI Adoption Analyst, Capgemini</h3><p class="mute">Current assignment</p><p>Analyse AI automation tool behaviour, and report on operational data with Excel and Power BI.</p></div>
+<div class="card"><h3>Software Engineer, IT support, Capgemini</h3><p class="mute">At Capgemini since March 2025</p><p>Manage service desk tickets, troubleshoot user issues and escalate when needed.</p></div>
+<div class="card"><h3>Java full-stack intern</h3><p class="mute">LS Automotive India, Chennai</p></div></div></section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Languages</h3><p>Java, Python, JavaScript, HTML, CSS</p></div>
+<div class="card"><h3>Frameworks</h3><p>React, Node.js</p></div>
+<div class="card"><h3>Fundamentals</h3><p>OOP, data structures, algorithms</p></div>
+<div class="card"><h3>Tools</h3><p>Git, GitHub, Excel, Power BI</p></div></div></section>
+<section id="education"><h2>Education and certifications</h2><div class="grid">
+<div class="card"><h3>M.Sc. Information Technology</h3><p>University of Madras (Distance Education), 2026</p></div>
+<div class="card"><h3>B.Sc. Computer Science</h3><p>S.T. Hindu College, 2024</p></div>
+<div class="card"><h3>Certifications</h3><p>Certified Java Full-Stack Developer</p><p>NPTEL Industry and Industrial Internet of Things</p></div></div></section>
+<section id="contact"><h2>Let’s connect</h2><p><a href="mailto:sheemaaswathy@gmail.com">sheemaaswathy@gmail.com</a></p><p><a href="https://github.com/achuuu219-wq">GitHub profile</a></p></section>
+<footer><a href="#home">Back to top</a></footer>
+</body></html>
